@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu                # ← remove ==1.7.4
+numpy
+pydantic

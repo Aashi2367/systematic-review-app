@@ -1,0 +1,11 @@
+("ST Elevation Myocardial Infarction"[Mesh] OR "Myocardial Infarction"[Mesh] OR "STEMI"[tiab] OR "ST-elevation myocardial infarction"[tiab] OR "ST elevation myocardial infarction"[tiab] OR "acute myocardial infarction"[tiab] OR "AMI"[tiab])  
+AND  
+("Percutaneous Coronary Intervention"[Mesh] OR "Angioplasty, Balloon, Coronary"[Mesh] OR "PCI"[tiab] OR "primary PCI"[tiab] OR "primary percutaneous coronary intervention"[tiab] OR "PPCI"[tiab] OR "coronary angioplasty"[tiab])  
+AND  
+("Prasugrel Hydrochloride"[Mesh] OR "Prasugrel"[tiab] OR "Efient"[tiab] OR "CS-747"[tiab])  
+AND  
+("Ticagrelor"[Mesh] OR "Ticagrelor"[tiab] OR "Brilinta"[tiab] OR "AZD6140"[tiab])  
+AND  
+("Randomized Controlled Trial"[pt] OR "Controlled Clinical Trial"[pt] OR "Randomized"[tiab] OR "Randomised"[tiab] OR "Randomly"[tiab] OR "Trial"[tiab] OR "Groups"[tiab])  
+NOT  
+("Animals"[Mesh] NOT "Humans"[Mesh])
